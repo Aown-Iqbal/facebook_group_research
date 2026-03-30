@@ -1,0 +1,104 @@
+# Facebook Group Research Configuration
+
+facebook:
+  base_url: "https://www.facebook.com"
+  login_url: "https://www.facebook.com/login"
+  groups_url: "https://www.facebook.com/groups"
+
+  # Authentication settings
+  auth:
+    session_timeout: 3600  # seconds
+    retry_attempts: 3
+    wait_between_attempts: 5  # seconds
+
+  # Browser settings
+  browser:
+    headless: false  # Set to true for production
+    slow_mo: 100  # milliseconds between actions (simulates human behavior)
+    viewport:
+      width: 1920
+      height: 1080
+    user_agent: "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+
+search:
+  keywords:
+    - "Shopify store owners"
+    - "E-commerce dropshipping help"
+    - "DTC brand founders"
+    - "Amazon FBA sellers support"
+    - "Ecommerce entrepreneurs"
+    - "Online store owners"
+    - "Dropshipping community"
+
+  filters:
+    min_members: 5000
+    exclude_keywords:
+      - "Promotion Allowed"
+      - "Drop your link"
+      - "Ads only"
+      - "Spam"
+    include_keywords:
+      - "Private"
+      - "Support"
+      - "Community"
+      - "Help"
+
+audit:
+  posts_to_check: 10
+  min_comments_per_post: 5
+  min_unique_commenters: 3
+  spam_threshold: 0.5  # 50% or more spam posts = discard group
+
+  pain_point_keywords:
+    - "How do I fix"
+    - "Need help with"
+    - "Struggling with"
+    - "Account banned"
+    - "Conversion rate low"
+    - "Shipping delay"
+    - "Payment issue"
+    - "Marketing problem"
+    - "Customer service"
+    - "Inventory management"
+    - "Website down"
+    - "SEO not working"
+
+scraping:
+  rate_limiting:
+    delay_between_actions: 2  # seconds
+    delay_between_groups: 10  # seconds
+    max_groups_per_hour: 50
+
+  selectors:
+    group_name: "h1"
+    member_count: "div[role='main'] div:has-text('members')"
+    posts: "div[role='article']"
+    post_content: "div[data-ad-preview='message']"
+    comments: "div[role='dialog'] div[role='article']"
+    comment_author: "a[role='link'][tabindex='0']"
+
+reporting:
+  output_file: "data/reports/ecommerce_leads.md"
+  table_columns:
+    - "Group Name"
+    - "Activity Level"
+    - "Common Pain Points"
+    - "Member Count"
+    - "Quality Score"
+
+  activity_levels:
+    high: "20+ posts/day"
+    medium: "10-19 posts/day"
+    low: "1-9 posts/day"
+    inactive: "<1 post/day"
+
+safety:
+  no_auto_join: true
+  no_auto_message: true
+  confirm_before_action: true
+  log_all_actions: true
+
+  privacy:
+    clear_session_on_exit: true
+    encrypt_sensitive_data: false  # Set to true for production
+    data_retention_days: 7

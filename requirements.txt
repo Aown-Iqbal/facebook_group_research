@@ -1,0 +1,11 @@
+playwright-stealth
+pyyaml
+python-dotenv
+beautifulsoup4==4.12.3
+lxml==5.2.1
+pytest
+pytest-asyncio
+pytest-playwright
+black
+isort
+mypy

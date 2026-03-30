@@ -1,0 +1,150 @@
+# Keyword configurations for Facebook group research
+
+search_phrases:
+  ecommerce:
+    - "Shopify store"
+    - "ecommerce store"
+    - "online business"
+    - "dropshipping"
+    - "Amazon FBA"
+    - "DTC brand"
+    - "digital product"
+    - "physical product"
+    - "store owner"
+    - "ecommerce entrepreneur"
+
+  problems:
+    - "help with"
+    - "problem with"
+    - "issue with"
+    - "struggling with"
+    - "can't figure out"
+    - "need advice"
+    - "how to fix"
+    - "why isn't"
+    - "not working"
+
+  platforms:
+    - "Shopify"
+    - "WooCommerce"
+    - "BigCommerce"
+    - "Amazon"
+    - "Etsy"
+    - "eBay"
+    - "Facebook Marketplace"
+    - "Instagram Shop"
+    - "TikTok Shop"
+
+  pain_points:
+    marketing:
+      - "conversion rate"
+      - "traffic"
+      - "SEO"
+      - "ads not converting"
+      - "social media"
+      - "email marketing"
+      - "customer acquisition"
+
+    technical:
+      - "website down"
+      - "payment gateway"
+      - "shipping issues"
+      - "inventory management"
+      - "app not working"
+      - "theme problem"
+      - "plugin conflict"
+
+    business:
+      - "scaling"
+      - "profit margins"
+      - "customer service"
+      - "refunds"
+      - "chargebacks"
+      - "legal issues"
+      - "taxes"
+
+    platform_specific:
+      - "account suspended"
+      - "ban appeal"
+      - "policy violation"
+      - "listing removed"
+      - "review manipulation"
+
+exclude_patterns:
+  spam_indicators:
+    - "promo"
+    - "advertise"
+    - "buy now"
+    - "limited offer"
+    - "discount code"
+    - "sale"
+    - "marketing service"
+    - "SEO package"
+    - "guru"
+    - "masterclass"
+    - "course"
+
+  low_quality:
+    - "follow for follow"
+    - "like for like"
+    - "share for share"
+    - "comment for comment"
+    - "engagement pod"
+
+  irrelevant:
+    - "job posting"
+    - "hiring"
+    - "recruitment"
+    - "career"
+    - "resume"
+
+include_patterns:
+  high_quality:
+    - "support group"
+    - "help community"
+    - "discussion"
+    - "questions"
+    - "advice"
+    - "troubleshooting"
+    - "best practices"
+
+  private_groups:
+    - "private"
+    - "closed"
+    - "members only"
+    - "approved only"
+
+activity_keywords:
+  high_activity:
+    - "daily"
+    - "active"
+    - "lively"
+    - "busy"
+    - "vibrant"
+
+  problem_solving:
+    - "solution"
+    - "fixed"
+    - "resolved"
+    - "helped"
+    - "worked"
+    - "thank you"
+
+engagement_metrics:
+  comment_indicators:
+    - "agree"
+    - "same here"
+    - "me too"
+    - "following"
+    - "interested"
+    - "thanks"
+    - "appreciate"
+
+  question_indicators:
+    - "?"
+    - "how"
+    - "what"
+    - "why"
+    - "when"
+    - "where"
+    - "which"
